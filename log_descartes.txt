@@ -1,0 +1,60 @@
+============================================================
+RELATÓRIO DE LIMPEZA DE DADOS
+Survey: Assistentes de IA e Maturidade Profissional
+============================================================
+
+Total bruto de respostas:  70
+Total de descartes:        16
+Total de respostas válidas:54
+
+------------------------------------------------------------
+DESCARTES DETALHADOS
+------------------------------------------------------------
+  Linha   3 | 2026/11/13 11:54:15 AM GMT-3 | Não deu consentimento
+  Linha   4 | 2026/11/13 1:08:34 PM GMT-3 | Menor de 18 anos
+  Linha   5 | 2026/11/13 1:56:13 PM GMT-3 | Não atua profissionalmente em programação
+  Linha   6 | 2026/11/13 6:39:31 PM GMT-3 | Pertence à turma (excluído por protocolo)
+  Linha   7 | 2026/11/14 7:25:27 AM GMT-3 | Não usou assistente de IA no trabalho nos últimos 30 dias
+  Linha   9 | 2026/11/14 9:36:05 AM GMT-3 | Não atua profissionalmente em programação
+  Linha  10 | 2026/11/14 11:34:19 AM GMT-3 | Pertence à turma (excluído por protocolo)
+  Linha  11 | 2026/11/14 3:32:18 PM GMT-3 | Falhou na pergunta de atenção (respondeu: '5 – Concordo totalmente')
+  Linha  13 | 2026/11/14 8:02:48 PM GMT-3 | Não atua profissionalmente em programação
+  Linha  14 | 2026/11/15 7:40:28 AM GMT-3 | Não atua profissionalmente em programação
+  Linha  17 | 2026/11/15 12:23:16 PM GMT-3 | Não atua profissionalmente em programação
+  Linha  19 | 2026/11/15 3:37:26 PM GMT-3 | Não usou assistente de IA no trabalho nos últimos 30 dias
+  Linha  21 | 2026/11/15 6:04:08 PM GMT-3 | Não atua profissionalmente em programação
+  Linha  23 | 2026/11/15 10:28:23 PM GMT-3 | Não usou assistente de IA no trabalho nos últimos 30 dias
+  Linha  24 | 2026/11/16 9:25:32 AM GMT-3 | Não atua profissionalmente em programação
+  Linha  38 | 2026/11/17 4:55:47 PM GMT-3 | Não atua profissionalmente em programação
+
+------------------------------------------------------------
+CONFIABILIDADE DOS CONSTRUTOS (Alfa de Cronbach)
+------------------------------------------------------------
+  Produtividade Percebida (3 itens): α = 0.717
+  Comportamento de Verificação (3 itens): α = 0.7628
+
+------------------------------------------------------------
+CORRELAÇÃO DE SPEARMAN (Experiência × Construtos)
+------------------------------------------------------------
+  Experiência × Produtividade: ρ = 0.3083  (t = 2.3371, n = 54)
+  Experiência × Verificação:   ρ = 0.2813   (t = 2.1137,  n = 54)
+
+------------------------------------------------------------
+MARGEM DE ERRO (proporção, 95%, p=0,5)
+------------------------------------------------------------
+  n = 54  →  margem ≈ ±13.3 p.p.
+
+------------------------------------------------------------
+ESTATÍSTICAS DESCRITIVAS
+------------------------------------------------------------
+  Score Produtividade: {'n': 54, 'mean': 4.432, 'median': 4.667, 'std': 0.548, 'min': 3.0, 'max': 5.0}
+  Score Verificação:   {'n': 54, 'mean': 4.099, 'median': 4.0, 'std': 0.781, 'min': 1.3333, 'max': 5.0}
+  Experiência (anos):  {'n': 54, 'mean': 2.119, 'median': 1.7, 'std': 2.0, 'min': 0.2, 'max': 11.0}
+
+------------------------------------------------------------
+DISTRIBUIÇÃO POR GRUPO DE EXPERIÊNCIA
+------------------------------------------------------------
+  < 1 ano: 11 respondentes
+  1 a 3 anos: 33 respondentes
+  3 a 6 anos: 7 respondentes
+  > 6 anos: 3 respondentes
