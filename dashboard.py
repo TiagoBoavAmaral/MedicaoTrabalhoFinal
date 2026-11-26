@@ -784,6 +784,7 @@ with abas[2]:
         title=f"RQ1 · E1 × Média P1–P3 (n = {n_1}, ρ = {fmt_num(rho_1, 3)})",
         color_discrete_sequence=["#4575b4"],
     )
+    fig_rq1.update_traces(line=dict(width=4), selector=dict(mode="lines"))
     fig_rq1.update_layout(height=360)
     st.plotly_chart(fig_rq1, width="stretch")
 
@@ -827,6 +828,7 @@ with abas[2]:
         title=f"RQ2 · E1 × Média V1–V3 (n = {n_2}, ρ = {fmt_num(rho_2, 3)})",
         color_discrete_sequence=["#d73027"],
     )
+    fig_rq2.update_traces(line=dict(width=4), selector=dict(mode="lines"))
     fig_rq2.update_layout(height=360)
     st.plotly_chart(fig_rq2, width="stretch")
 

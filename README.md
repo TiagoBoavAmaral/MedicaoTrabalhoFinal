@@ -1,11 +1,14 @@
 # Assistentes de IA e Maturidade Profissional no Desenvolvimento de Software
 
 **Disciplina:** Medição e Experimentação em Engenharia de Software (PUC Minas · 2º/2026)  
+
 **Integrantes:**
 - João Victor Filardi Souza Pinto
 - Kayque Allan Ribeiro Freitas
 - Leonardo de Freitas Viana
 - Tiago Boaventura Amaral
+
+**Link do Formulário:** https://forms.gle/G4aoseXLwAfixHpj6
 
 ---
 
